@@ -10,7 +10,7 @@ dash-core-components==1.12.1
 dash-html-components==1.1.1
 dash-renderer==1.8.2
 dash-table==4.10.1
-Django==3.1.2
+Django==4.2.25
 filelock==3.0.12
 Flask==1.1.2
 Flask-Compress==1.7.0
