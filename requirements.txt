@@ -51,5 +51,5 @@ torchvision==0.6.0+cu101
 tqdm==4.51.0
 transformers==3.4.0
 tweepy==3.9.0
-urllib3==1.25.11
+urllib3==2.6.3
 Werkzeug==1.0.1
